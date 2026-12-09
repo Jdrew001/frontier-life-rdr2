@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Frontier Life",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "FrontierLife.sln", "--configuration", "Debug"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "Run Frontier Life Tests",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["test", "--solution", "FrontierLife.sln", "--minimum-expected-tests", "1"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": ["$msCompile"]
+    }
+  ]
+}

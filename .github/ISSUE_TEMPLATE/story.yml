@@ -1,0 +1,23 @@
+name: Story
+description: Describe a player-facing or contributor-facing capability.
+title: "[Story] "
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User story
+      placeholder: As a [player or contributor], I want [capability] so that [benefit].
+    validations:
+      required: true
+  - type: input
+    id: epic
+    attributes:
+      label: Parent epic
+      description: Link to the related epic if there is one.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe testable outcomes and any relevant disabled-feature or failure behavior.
+    validations:
+      required: true

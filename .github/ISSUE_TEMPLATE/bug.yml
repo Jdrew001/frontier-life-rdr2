@@ -1,0 +1,35 @@
+name: Bug
+description: Report a reproducible problem with Frontier Life or its developer tooling.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant feature flags or the command that failed.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide the Frontier Life revision and OS. For in-game bugs, include the game build, ASI loader, Script Hook, and managed bridge versions.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Paste relevant log excerpts with personal paths and secrets removed. Keep game files, saves, and loader binaries out of attachments.

@@ -1,0 +1,23 @@
+name: Task
+description: Track a focused engineering, documentation, or tooling deliverable.
+title: "[Task] "
+body:
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: Describe the work, affected project, and any constraints.
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Related issue
+      description: Link to a parent story, epic, or bug if applicable.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: List the checks that will show the task is complete.
+    validations:
+      required: true

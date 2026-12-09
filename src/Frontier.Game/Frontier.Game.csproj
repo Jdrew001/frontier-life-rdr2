@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Frontier.Core/Frontier.Core.csproj" />
+    <ProjectReference Include="../Frontier.Character/Frontier.Character.csproj" />
+    <ProjectReference Include="../Frontier.Survival/Frontier.Survival.csproj" />
+    <ProjectReference Include="../Frontier.Environment/Frontier.Environment.csproj" />
+    <ProjectReference Include="../Frontier.Camping/Frontier.Camping.csproj" />
+    <ProjectReference Include="../Frontier.Hunting/Frontier.Hunting.csproj" />
+    <ProjectReference Include="../Frontier.Resources/Frontier.Resources.csproj" />
+    <ProjectReference Include="../Frontier.Construction/Frontier.Construction.csproj" />
+    <ProjectReference Include="../Frontier.Homestead/Frontier.Homestead.csproj" />
+    <ProjectReference Include="../Frontier.Agriculture/Frontier.Agriculture.csproj" />
+    <ProjectReference Include="../Frontier.Occupations/Frontier.Occupations.csproj" />
+    <ProjectReference Include="../Frontier.Economy/Frontier.Economy.csproj" />
+    <ProjectReference Include="../Frontier.Conversations/Frontier.Conversations.csproj" />
+  </ItemGroup>
+</Project>

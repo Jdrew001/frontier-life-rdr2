@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Frontier Life Tests",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Build Frontier Life",
+      "program": "${workspaceFolder}/tests/Frontier.Core.Tests/bin/Debug/net10.0/Frontier.Core.Tests.dll",
+      "args": ["--minimum-expected-tests", "1"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+name: Epic
+description: Plan an outcome that spans several stories or modules.
+title: "[Epic] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Describe what players or contributors will be able to do when this epic is complete.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and dependencies
+      description: Identify the modules, constraints, and dependencies involved.
+    validations:
+      required: true
+  - type: textarea
+    id: child-issues
+    attributes:
+      label: Child issues
+      description: List planned stories and tasks. Add issue links as they are created.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Completion criteria
+      description: Give observable outcomes and the evidence needed to close the epic.
+    validations:
+      required: true

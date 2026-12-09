@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Frontier.Core/Frontier.Core.csproj" />
+  </ItemGroup>
+</Project>
