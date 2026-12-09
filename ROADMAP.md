@@ -6,7 +6,7 @@ Milestones are ordered by dependency. Gameplay capabilities and release dates re
 
 - [x] Record the Script Hook runtime and framework decision.
 - [x] Set up the solution, module boundaries, centralized build configuration, and shared contracts.
-- [x] Add issue forms, cross-platform CI configuration, and baseline automated tests.
+- [x] Add issue forms, local build instructions, and baseline automated tests.
 
 ## 1. Story Mode host
 

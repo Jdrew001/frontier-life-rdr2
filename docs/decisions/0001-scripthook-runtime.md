@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | `Frontier.Game` | `net48`, x64 | Match the planned Windows managed host and process architecture. |
 | Core and gameplay modules | `netstandard2.0` | Share platform-neutral assemblies between the Windows host and modern .NET tooling. |
-| Automated tests | `net10.0` | Run locally and in CI on a current LTS runtime. |
+| Automated tests | `net10.0` | Run locally on a current LTS runtime. |
 
 Use the .NET 10 SDK for all three targets. The adapter uses the build-only reference assemblies from NuGet, which allows the managed build to run on a machine without .NET Framework installed. Test tooling uses xUnit with Microsoft.Testing.Platform. [Reference assembly package](https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies/1.0.3), [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core), [xUnit test runner documentation](https://xunit.net/docs/getting-started/v3/microsoft-testing-platform)
 

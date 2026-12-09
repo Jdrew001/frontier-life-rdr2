@@ -12,7 +12,7 @@ dotnet build FrontierLife.sln --configuration Release --no-restore
 dotnet test --solution FrontierLife.sln --configuration Release --no-build --no-restore --minimum-expected-tests 1
 ```
 
-The .NET Framework reference assemblies used to compile the adapter are restored from NuGet. The build and tests can run without a copy of RDR2, an ASI loader, or Script Hook. GitHub Actions runs the same commands on Ubuntu and Windows for pull requests and pushes to `main`.
+NuGet restores the .NET Framework reference assemblies used to compile the adapter. Run the build and tests locally. They work without a copy of RDR2, an ASI loader, or Script Hook.
 
 ### Visual Studio Code
 
@@ -31,7 +31,7 @@ For a build only, use **Terminal → Run Build Task**. For tests without the deb
 | `services/ai-server/` | Reserved for an optional out-of-process conversations service |
 | `assets/`, `configs/` | Original or redistributable assets and shareable configuration |
 | `tests/`, `tools/`, `docs/` | Automated tests, development tools, and decision records |
-| `.github/` | Build workflow and epic, story, task, and bug forms |
+| `.github/` | Epic, story, task, and bug forms |
 
 ## Game runtime
 
@@ -43,4 +43,4 @@ Use an epic for work spanning several deliverables, a story for a user-facing ou
 
 Contribute independently developed code and only assets for which the project has redistribution rights. Keep game files, extracted content, third-party runtime binaries, and SDK archives outside source control. Record the source and license of any third-party library or asset and retain any required notices. Frontier Life's own distribution license is pending a maintainer decision.
 
-The scaffold uses xUnit under Apache-2.0 for tests and Microsoft's MIT-licensed reference assembly package for compilation. NuGet restores both packages during development and CI. [xUnit package and license](https://www.nuget.org/packages/xunit.v3/4.0.4), [Microsoft reference assembly package and license](https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies/1.0.3)
+The scaffold uses xUnit under Apache-2.0 for tests and Microsoft's MIT-licensed reference assembly package for compilation. [xUnit package and license](https://www.nuget.org/packages/xunit.v3/4.0.4), [Microsoft reference assembly package and license](https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies/1.0.3)

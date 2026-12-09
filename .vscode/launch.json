@@ -2,6 +2,13 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "name": "Build Frontier Life (Release)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "dotnet build FrontierLife.sln --configuration Release",
+      "cwd": "${workspaceFolder}"
+    },
+    {
       "name": "Debug Frontier Life Tests",
       "type": "coreclr",
       "request": "launch",
