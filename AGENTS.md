@@ -16,7 +16,7 @@
 
 ## Verification
 
-Run these commands from the repository root before reporting a C# change as verified.
+Run these commands locally from the repository root before reporting a C# change as verified.
 
 ```sh
 dotnet restore FrontierLife.sln
