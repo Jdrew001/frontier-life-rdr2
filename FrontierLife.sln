@@ -37,6 +37,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Frontier.Core.Tests", "tests\Frontier.Core.Tests\Frontier.Core.Tests.csproj", "{7B36D1D7-B4A1-473B-99C5-F9A7027DA33B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Frontier.Character.Tests", "tests\Frontier.Character.Tests\Frontier.Character.Tests.csproj", "{8F5AFEF1-7437-418B-857F-625D8E6191CB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -103,6 +105,10 @@ Global
 		{7B36D1D7-B4A1-473B-99C5-F9A7027DA33B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7B36D1D7-B4A1-473B-99C5-F9A7027DA33B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7B36D1D7-B4A1-473B-99C5-F9A7027DA33B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F5AFEF1-7437-418B-857F-625D8E6191CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F5AFEF1-7437-418B-857F-625D8E6191CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F5AFEF1-7437-418B-857F-625D8E6191CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F5AFEF1-7437-418B-857F-625D8E6191CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -123,5 +129,6 @@ Global
 		{CF9AA722-5298-4A6F-ABEF-66DABA23050C} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{C045B6EE-1872-4FDC-ABBB-14FC9192329B} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{7B36D1D7-B4A1-473B-99C5-F9A7027DA33B} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+		{8F5AFEF1-7437-418B-857F-625D8E6191CB} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal

@@ -20,7 +20,7 @@ All projects share C# language version, nullable checking, and warning policy fr
 
 ## Gameplay module ownership
 
-These are planned responsibilities. The projects currently contain build metadata.
+The table lists the planned responsibilities of each gameplay module.
 
 | Module | Owns |
 | --- | --- |
@@ -46,6 +46,10 @@ These are planned responsibilities. The projects currently contain build metadat
 | `IGameplayEvent`, `IGameplayEventBus` | Synchronous typed publication on the caller's thread and subscription disposal. Use data-only payloads for events shared by modules. |
 | `IFrontierLogger` | Level-based diagnostics with an optional exception. The host supplies the logging implementation. |
 | `IModuleStateStore` | Typed save and load scoped by the host to a module and save context. A missing key returns null. A storage or decoding error should surface as a failure. |
+
+## Character state defaults
+
+The first character snapshot uses schema version `1` and starts with `0` progression points. `CharacterStateRepository` uses the `character` key within the store scoped to the active save. If the key is missing, `LoadOrCreate()` returns a fresh snapshot with those defaults. An explicit `Save()` persists the snapshot in that save's scope.
 
 ## Future host integration
 
